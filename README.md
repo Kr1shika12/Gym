@@ -1,33 +1,35 @@
 # 🏋️ Gym Membership Management System
 
-A Python-based Gym Membership Management System that helps manage gym operations efficiently using a MySQL database. The application provides a menu-driven interface to manage members, trainers, training sessions, and membership records.
+A Python-based **Gym Membership Management System** that helps manage gym operations efficiently using a **MySQL database**. This menu-driven application allows users to manage members, trainers, training sessions, and membership records through a simple command-line interface.
+
+---
 
 ## 📌 Features
 
 ### 👤 Member Management
 - Add new members
-- Update member details
-- Delete members
 - View all members
 - Search members by name
+- Update member details
+- Delete member records
 
 ### 💪 Trainer Management
 - Add trainers
-- Update trainer information
-- Delete trainers
 - View all trainers
 - Search trainers by name
+- Update trainer details
+- Delete trainer records
 
 ### 🏃 Session Management
 - Schedule training sessions
-- Update session details
-- Delete sessions
 - View all sessions
 - Search sessions by date
+- Update session details
+- Delete sessions
 
 ### 📅 Membership Tracking
-- Track expired memberships
-- View membership start and end dates
+- Track membership expiration dates
+- Manage membership start and end dates
 
 ---
 
@@ -35,28 +37,16 @@ A Python-based Gym Membership Management System that helps manage gym operations
 
 - Python 3
 - MySQL
-- mysql-connector-python
+- MySQL Connector for Python (`mysql-connector-python`)
 - SQL
-- VS Code
+- Visual Studio Code
 
 ---
 
-## 📂 Database Tables
+## 📂 Project Structure
 
-The project uses three tables:
-
-- **Members**
-- **Trainers**
-- **Sessions**
-
-These tables are linked using foreign keys to maintain data consistency.
-
----
-
-## 📋 Project Structure
-
-```
-Gym-Membership-Management-System/
+```text
+Gym-Management-System/
 │
 ├── gym_membership_management.py
 ├── README.md
@@ -67,12 +57,13 @@ Gym-Membership-Management-System/
 
 ## ⚙️ Prerequisites
 
+Before running the project, install:
+
 - Python 3.x
 - MySQL Server
-- MySQL Workbench (optional)
-- mysql-connector-python
+- MySQL Workbench (Recommended)
 
-Install the required package:
+Install the required Python package:
 
 ```bash
 pip install mysql-connector-python
@@ -80,94 +71,92 @@ pip install mysql-connector-python
 
 ---
 
-## 🗄️ Database Configuration
+## 🚀 Setup
 
-Create a MySQL database:
-
-```sql
-CREATE DATABASE gym_membership_management;
-```
-
-Update the database connection credentials inside the project if needed:
-
-```python
-host="localhost"
-user="root"
-password="your_password"
-database="gym_membership_management"
-```
-
----
-
-## ▶️ How to Run
-
-Clone the repository:
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/Kr1shika12/Gym-Management-System.git
 ```
 
-Navigate to the project folder:
+### 2. Open the project folder
 
 ```bash
 cd Gym-Management-System
 ```
 
-Run the program:
+### 3. Create the database
+
+Open MySQL Workbench and execute the `database.sql` file.
+
+### 4. Update database credentials
+
+Open `gym_membership_management.py` and update the MySQL connection details if required:
+
+```python
+host = "localhost"
+user = "root"
+password = "YOUR_PASSWORD"
+database = "gym_membership_management"
+```
+
+### 5. Run the project
 
 ```bash
-python gym_management.py
+python gym_membership_management.py
+```
+
+or
+
+```bash
+py gym_membership_management.py
 ```
 
 ---
 
-## 📖 Menu Options
+## 📋 Menu Options
 
-```
-1. Add Member
-2. Add Trainer
-3. Add Session
-4. Update Member
-5. Update Trainer
-6. Update Session
-7. Delete Member
-8. Delete Trainer
-9. Delete Session
-10. Show All Members
-11. Search Member by Name
-12. Show All Trainers
-13. Search Trainer by Name
-14. Show All Sessions
-15. Search Session by Date
-16. Track Membership Expiration
-0. Exit
-```
+- Add Member
+- Add Trainer
+- Add Session
+- Update Member
+- Update Trainer
+- Update Session
+- Delete Member
+- Delete Trainer
+- Delete Session
+- View All Members
+- Search Member by Name
+- View All Trainers
+- Search Trainer by Name
+- View All Sessions
+- Search Session by Date
+- Track Membership Expiration
+- Exit
 
 ---
 
-## ✨ Key Concepts Used
+## 📚 Concepts Used
 
-- Python Functions
-- Modular Programming
+- Python Programming
+- Functions
 - MySQL Database Connectivity
 - CRUD Operations
 - SQL Queries
-- Foreign Keys
 - Menu-Driven Programming
-- Exception Handling (can be extended)
+- Database Management
 
 ---
 
 ## 🚀 Future Enhancements
 
-- User Login Authentication
+- User Authentication
+- Attendance Management
+- Payment & Billing System
 - GUI using Tkinter or PyQt
-- Billing and Payment Management
-- Attendance Tracking
-- BMI Calculator
-- Email Notifications for Membership Expiry
-- Dashboard and Reports
-- Export Records to Excel/PDF
+- Email Notifications
+- Reports and Analytics
+- Export Data to Excel/PDF
 
 ---
 
@@ -179,6 +168,6 @@ GitHub: https://github.com/Kr1shika12
 
 ---
 
-## 📜 License
+## 📄 License
 
-This project is developed for educational and learning purposes.
+This project was developed for educational and learning purposes.
