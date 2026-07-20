@@ -58,9 +58,9 @@ These tables are linked using foreign keys to maintain data consistency.
 ```
 Gym-Membership-Management-System/
 │
-├── gym_management.py
+├── gym_membership_management.py
 ├── README.md
-└── MySQL Database
+└── database.sql
 ```
 
 ---
